@@ -1,0 +1,19 @@
+# 1. Obsidian 工作区状态（随时变，不需要回滚）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json       # 手机端也会生成
+
+# 2. LiveSync 本地缓存与设备私钥
+.obsidian/plugins/obsidian-livesync/data.json
+.obsidian/plugins/obsidian-livesync/localDatabase***.json
+.obsidian/plugins/obsidian-livesync/lock.json
+
+# 3. 其他插件的「运行时」缓存（可选，按需要补充）
+.obsidian/plugins/obsidian-git/data.json
+.obsidian/plugins/obsidian-remember-cursor-position/data.json
+
+# 4. 系统垃圾
+.DS_Store
+Thumbs.db
+
+# 5. 如果你用「workspace」插件的额外布局文件
+.obsidian/plugins/workspace-plus/*.json
