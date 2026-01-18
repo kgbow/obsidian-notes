@@ -10,6 +10,7 @@ title: JS 事件循环（宏任务 微任务顺序，Promise await 的执行时�
 ## 30 秒回答
 JS 在浏览器/Node 里是“单线程执行 + 事件循环调度”。同步代码先跑完；每一轮循环先取一个宏任务（task）执行，执行过程中产生的微任务（microtask）会在“本轮宏任务结束后、下一轮宏任务开始前”清空。`Promise.then/catch/finally`、`queueMicrotask` 属于微任务；`setTimeout`/`setInterval`、I/O、UI 事件回调通常是宏任务。`async/await` 本质是 Promise：`await` 之后的代码会被安排到微任务队列里继续执行。
 
+
 ## 关键点（记住就够用）
 - 同步栈清空后才会处理队列；微任务优先于下一轮宏任务。
 - 微任务会“清空到队列为空”为止（可能导致长时间占用，卡 UI）。

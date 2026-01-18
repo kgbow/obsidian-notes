@@ -17,3 +17,5 @@ Thumbs.db
 
 # 5. 如果你用「workspace」插件的额外布局文件
 .obsidian/plugins/workspace-plus/*.json
+
+.claude
